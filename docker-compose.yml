@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    ports:
+      - "9001:9001"
+    container_name: ilocosscript-app
